@@ -133,3 +133,5 @@ import math
 # print(s,math.sin(x))    
 # #18
 #25
+from function2 import getPrimeNumbers
+print(getPrimeNumbers([1,2,4,5,6]))
