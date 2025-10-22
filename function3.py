@@ -212,4 +212,76 @@
 #         return power2(a,n)
 # print(power3(1,5))    
 #28
+#
+
+
+
+# a=input()
+# #if "sh" in a or "ch" in a or "ng" in a:
+# a=a[::-1]
+# d=a.replace("hs","sh")
+# a.replace("hc","ch")
+# a.replace("gn","ng")
+# print(a)
+
+# m=int(input())
+# n=list(map(int,input().split()))
+# n.remove(max(n))
+# def max_1(n):
+#  k=n[0]
+#  for i in range(len(n)):
+#     if k<n[i]:
+#         k=n[i]    
+#  return k       
+   
+# print(max_1(n))       
+# a,b,c=map(int,(input()).split())
+# s=0
+# if a%2==1:
+#     s+=a//2+1
+# elif a%2==0:
+#        s+=a//2
+        
+# if b%2==1:
+#     s+=b//2+1
+# elif b%2==0:
+#        s+=b//2
+# if c%2==1:
+#     s+=c//2+1
+# elif c%2==0:
+#        s+=c//2
+# print(s)       
+
+# for i in range(a+1):
+#    if i+i%100==a:
+#       print(i,end=" ")     
+# m=int(input())
+# n=list(map(int,input().split()))
+# def max_1(n):
+#  k=n[0]
+#  for i in range(len(n)):
+#     if k<n[i]:
+#         k=n[i]    
+#  return k       
+   
+# print(max_1(n))
+# n=int(input())
+    
+    
+    
+# for i in range(n):
+#     k=int(input())
+#     n=list(map(int,input().split()))
+#     n1=list(map(int,input().split()
+from typing import Callable, Iterable
+
+
+def Filter(func:Callable,s:Iterable)->Iterable:
+        l=[]
+        for i in s:
+            if func(i):
+              l.append(i)
+        return l
  
+n=Filter(lambda x:x%2==0,list(map(int,input().split())))
+print(n)

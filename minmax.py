@@ -343,3 +343,4 @@
 #         if n[i]%2==0 and  m+1==i :
 #          k=n[i]    
 #          m=i         
+@decarator
